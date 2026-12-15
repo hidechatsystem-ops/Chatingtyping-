@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "441826215874",
+    "project_id": "chatingtyping-992a0",
+    "storage_bucket": "chatingtyping-992a0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:441826215874:android:4650b660399b039912b85b",
+        "android_client_info": {
+          "package_name": "com.aistudio.chatingtyping.xtkzmp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "441826215874-pa07end667hnne34qtk0gj1s359hpmau.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDPTdivNgVWGf-gg5zrHmcJD543GqLcNsU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "441826215874-pa07end667hnne34qtk0gj1s359hpmau.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- Crown -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M14.5,5.5 L16.2,2.5 L18.0,4.5 L20.5,2.8 L19.8,6.5 L14.5,5.5 Z" />
+    <!-- Speech bubble silhouette with eye cutouts -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillType="evenOdd"
+        android:pathData="M6,6 C3.8,6 2,7.8 2,10 L2,15 C2,17.2 3.8,19 6,19 L14.5,19 L18.5,22 L17.8,18.7 C19.7,18.1 21,16.7 21,15 L21,10 C21,7.8 19.2,6 17,6 Z M8.5,11 A1.5,1.5 0 1,0 8.5,14 A1.5,1.5 0 1,0 8.5,11 Z M14.5,11 A1.5,1.5 0 1,0 14.5,14 A1.5,1.5 0 1,0 14.5,11 Z" />
+</vector>

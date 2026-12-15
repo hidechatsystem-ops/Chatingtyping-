@@ -1,0 +1,6 @@
+{
+  "name": "ChatingTyping",
+  "description": "Neon-purple 3D messaging, WebRTC audio and video calling, group chats, stories, and status app.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

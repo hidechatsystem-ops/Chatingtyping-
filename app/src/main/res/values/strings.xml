@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">ChatingTyping</string>
+    <string name="brand_chating">CHATING</string>
+    <string name="brand_typing">TYPING</string>
+    <string name="sign_in_google">Sign in with Google</string>
+    <string name="sign_in_subtitle">Sign in with Google to open your chats</string>
+    <string name="status_online">Online</string>
+    <string name="label_today">Today</string>
+    <string name="type_message_hint">Type a message…</string>
+    <string name="audio_call_label">Audio Call</string>
+    <string name="video_call_label">Video Call</string>
+    <string name="end_call_label">End Call</string>
+    <string name="mute_label">Mute</string>
+    <string name="unmute_label">Unmute</string>
+    <string name="speaker_label">Speaker</string>
+    <string name="camera_off_label">Camera Off</string>
+    <string name="camera_on_label">Camera On</string>
+    <string name="bluetooth_label">Bluetooth</string>
+    <string name="more_label">More</string>
+    <string name="file_manager_label">File Manager</string>
+    <string name="notif_channel_messages">ChatingTyping Messages</string>
+    <string name="notif_channel_calls">ChatingTyping Calls</string>
+</resources>
